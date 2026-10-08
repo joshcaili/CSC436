@@ -1,6 +1,6 @@
 # Project1 - Restaurant Page
 
-A responsive menu built with HTML, CSS, Bootstrap, and JavaScript. Browse sandwiches, appetizers, rice boxes, and beverages, and filter the menu by category.
+A responsive menu built with HTML, CSS, and JavaScript. Browse sandwiches, appetizers, rice boxes, and beverages, and filter the menu by category.
 
 # How To Run locally
 
