@@ -1,3 +1,4 @@
-v # Emacs backup / auto-save files
+# Emacs backup / auto-save files
 *~
 \#*\#
+.DS_Store
