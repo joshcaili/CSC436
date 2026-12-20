@@ -25,7 +25,18 @@ button {
   cursor: pointer;
 }
 
+a {
+  color: #3d663f;
+  text-underline-offset: 4px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
 .brand {
+  text-decoration: none;
   color: #3d663f;
   font-size: 24px;
   font-weight: bold;
@@ -65,7 +76,7 @@ header {
   border-bottom: 2px solid #d85a35;
 }
 
-.site-header, .order-options, .card-action {
+.site-header, .card-action {
   display: flex;
 }
 
@@ -73,16 +84,9 @@ header {
   justify-content: space-between;
 }
 
-.order-options {
-  gap: 12px;
-}
-
-.order-options p {
-  margin: 0;
-  padding: 6px 12px;
-  background: #3d663f;
-  color: white;
-  border-radius: 20px;
+.site-header {
+  flex-wrap: wrap;
+  gap: 8px 20px;
 }
 
 .menu-filters {

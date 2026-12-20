@@ -9,9 +9,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
   <header class="site-header">
-    <p class="brand">Banhmigos Park Place</p>
+    <a class="brand" href="#top">Banhmigos Park Place</a>
+    <nav aria-label="Page">
+      <a href="#menu">Menu</a>
+      <a href="#hours">Hours</a>
+    </nav>
     <p>636 Park Place, Brooklyn, NY</p>
   </header>
 
@@ -19,70 +23,70 @@
     <section>
       <h1>Order Banhmigos</h1>
       <p>Grab a bánh mì, a rice box, or bubble tea from our kitchen.</p>
-      <div class="order-options"><p>Pickup</p><p>Delivery</p></div>
+      <p>Pickup and delivery available.</p>
       <img src="assets/images/banhmigos-food.jpg" alt="Vietnamese rice, spring rolls, noodles, and fresh vegetables served on plates">
     </section>
 
-    <nav class="menu-filters">
+    <div id="menu" class="menu-filters" role="group" aria-label="Filter menu">
       <button class="filter-button active-filter" data-filter="all">All</button>
       <button class="filter-button" data-filter="sandwiches">Sandwiches</button>
       <button class="filter-button" data-filter="appetizer">Appetizer</button>
       <button class="filter-button" data-filter="rice">Rice Boxes</button>
       <button class="filter-button" data-filter="beverages">Beverages</button>
-    </nav>
+    </div>
     <p id="filter-message">Showing all menu items.</p>
 
     <section data-category="sandwiches">
       <h2>Sandwiches</h2>
       <div class="menu-grid">
-      <div class="menu-card">
-        <h3>Grilled Pork Bánh Mì</h3>
-        <p>Flame-grilled pork, cucumber, cilantro, and pickled carrot on a crisp baguette.</p>
-        <div class="card-action"><p>$12.25</p><button>Add</button></div>
-      </div>
-      <div class="menu-card">
-        <h3>Grilled Chicken Bánh Mì</h3>
-        <p>Marinated grilled chicken with fresh herbs and pickled vegetables.</p>
-        <div class="card-action"><p>$12.25</p><button>Add</button></div>
-      </div>
+        <article class="menu-card">
+          <h3>Grilled Pork Bánh Mì</h3>
+          <p>Flame-grilled pork, cucumber, cilantro, and pickled carrot on a crisp baguette.</p>
+          <div class="card-action"><p>$12.25</p><button>Add</button></div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Chicken Bánh Mì</h3>
+          <p>Marinated grilled chicken with fresh herbs and pickled vegetables.</p>
+          <div class="card-action"><p>$12.25</p><button>Add</button></div>
+        </article>
       </div>
     </section>
 
     <section data-category="appetizer">
       <h2>Appetizer</h2>
       <div class="menu-grid">
-      <div class="menu-card">
-        <h3>Shrimp Summer Rolls</h3>
-        <p>Fresh greens, rice vermicelli, shrimp, and peanut hoisin sauce.</p>
-        <div class="card-action"><p>$8.50</p><button>Add</button></div>
-      </div>
+        <article class="menu-card">
+          <h3>Shrimp Summer Rolls</h3>
+          <p>Fresh greens, rice vermicelli, shrimp, and peanut hoisin sauce.</p>
+          <div class="card-action"><p>$8.50</p><button>Add</button></div>
+        </article>
       </div>
     </section>
 
     <section data-category="rice">
       <h2>Rice Boxes</h2>
       <div class="menu-grid">
-      <div class="menu-card">
-        <h3>Grilled Pork Rice Box</h3>
-        <p>Jasmine rice, grilled pork, side salad, egg, roasted peanuts, and fish sauce.</p>
-        <div class="card-action"><p>$12.50</p><button>Add</button></div>
-      </div>
+        <article class="menu-card">
+          <h3>Grilled Pork Rice Box</h3>
+          <p>Jasmine rice, grilled pork, side salad, egg, roasted peanuts, and fish sauce.</p>
+          <div class="card-action"><p>$12.50</p><button>Add</button></div>
+        </article>
       </div>
     </section>
 
     <section data-category="beverages">
       <h2>Beverages</h2>
       <div class="menu-grid">
-      <div class="menu-card">
-        <h3>Original Bubble Tea</h3>
-        <p>Black tea with non-dairy creamer and chewy tapioca pearls.</p>
-        <div class="card-action"><p>$5.75</p><button>Add</button></div>
-      </div>
+        <article class="menu-card">
+          <h3>Original Bubble Tea</h3>
+          <p>Black tea with non-dairy creamer and chewy tapioca pearls.</p>
+          <div class="card-action"><p>$5.75</p><button>Add</button></div>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer id="hours">
     <p>Open 11:30 AM–9:00 PM</p>
   </footer>
 
