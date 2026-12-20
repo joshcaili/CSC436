@@ -42,12 +42,22 @@
         <article class="menu-card">
           <h3>Grilled Pork Bánh Mì</h3>
           <p>Flame-grilled pork, cucumber, cilantro, and pickled carrot on a crisp baguette.</p>
-          <div class="card-action"><p>$12.25</p><button>Add</button></div>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
         </article>
         <article class="menu-card">
           <h3>Grilled Chicken Bánh Mì</h3>
           <p>Marinated grilled chicken with fresh herbs and pickled vegetables.</p>
-          <div class="card-action"><p>$12.25</p><button>Add</button></div>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
         </article>
       </div>
     </section>
@@ -58,7 +68,12 @@
         <article class="menu-card">
           <h3>Shrimp Summer Rolls</h3>
           <p>Fresh greens, rice vermicelli, shrimp, and peanut hoisin sauce.</p>
-          <div class="card-action"><p>$8.50</p><button>Add</button></div>
+          <div class="card-action">
+            <p>$8.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
         </article>
       </div>
     </section>
@@ -69,7 +84,12 @@
         <article class="menu-card">
           <h3>Grilled Pork Rice Box</h3>
           <p>Jasmine rice, grilled pork, side salad, egg, roasted peanuts, and fish sauce.</p>
-          <div class="card-action"><p>$12.50</p><button>Add</button></div>
+          <div class="card-action">
+            <p>$12.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
         </article>
       </div>
     </section>
@@ -80,11 +100,18 @@
         <article class="menu-card">
           <h3>Original Bubble Tea</h3>
           <p>Black tea with non-dairy creamer and chewy tapioca pearls.</p>
-          <div class="card-action"><p>$5.75</p><button>Add</button></div>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
         </article>
       </div>
     </section>
   </main>
+
+  <p id="order" role="status"></p>
 
   <footer id="hours">
     <p>Open 11:30 AM–9:00 PM</p>

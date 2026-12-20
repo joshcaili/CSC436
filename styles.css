@@ -115,10 +115,12 @@ header {
 
 .card-action {
   align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .card-action p {
-  margin: 0;
+  margin: 0 auto 0 0;
   font-weight: bold;
 }
 
@@ -126,8 +128,34 @@ header {
   padding: 6px 14px;
   border: 0;
   border-radius: 4px;
-  background: #d85a35;
+  background: #b23f1e;
   color: white;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.card-action .remove {
+  background: #3d663f;
+}
+
+.card-action button:disabled {
+  background: #e7ece5;
+  color: #546052;
+  cursor: default;
+}
+
+#order {
+  position: sticky;
+  bottom: 0;
+  margin: 0;
+  padding: 12px;
+  background: #29352e;
+  color: white;
+  text-align: center;
+}
+
+html {
+  scroll-padding-bottom: 80px;
 }
 
 footer {
