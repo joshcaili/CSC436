@@ -2,25 +2,29 @@ const filterButtons = document.querySelectorAll('.filter-button');
 const menuSections = document.querySelectorAll('main section[data-category]');
 const filterMessage = document.querySelector('#filter-message');
 
-filterButtons.forEach((button) => {
-  button.addEventListener('click', () => {
-    const filter = button.dataset.filter;
+function filterMenu(button) {
+  const filter = button.dataset.filter;
+  let count = 0;
 
-    filterButtons.forEach((filterButton) => {
-      filterButton.classList.remove('active-filter');
-    });
-    button.classList.add('active-filter');
-
-    menuSections.forEach((section) => {
-      const shouldShow = filter === 'all' || section.dataset.category === filter;
-      section.classList.toggle('hidden-section', !shouldShow);
-    });
-
-    filterMessage.textContent = filter === 'all'
-      ? 'Showing all menu items.'
-      : `Showing ${button.textContent}.`;
+  filterButtons.forEach((option) => {
+    option.setAttribute('aria-pressed', option === button);
   });
+
+  menuSections.forEach((section) => {
+    const shouldShow = filter === 'all' || section.dataset.category === filter;
+    section.classList.toggle('hidden-section', !shouldShow);
+    if (shouldShow) count += section.querySelectorAll('.menu-card').length;
+  });
+
+  const category = filter === 'all' ? 'Full menu' : button.textContent;
+  filterMessage.textContent = `${category} · ${count} ${count === 1 ? 'item' : 'items'}`;
+}
+
+filterButtons.forEach((button) => {
+  button.addEventListener('click', () => filterMenu(button));
 });
+
+filterMenu(document.querySelector('[data-filter="all"]'));
 
 const menuCards = document.querySelectorAll('.menu-card');
 const order = document.querySelector('#order');
