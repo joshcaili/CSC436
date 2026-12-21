@@ -31,19 +31,123 @@
 
     <div id="menu" class="menu-filters" role="group" aria-label="Filter menu">
       <button class="filter-button" data-filter="all">All</button>
-      <button class="filter-button" data-filter="sandwiches">Sandwiches</button>
-      <button class="filter-button" data-filter="appetizer">Appetizer</button>
+      <button class="filter-button" data-filter="appetizer">Appetizers</button>
+      <button class="filter-button" data-filter="sandwiches">Bánh Mì Sandwiches</button>
+      <button class="filter-button" data-filter="tacos">Vietnamese Style Tacos</button>
+      <button class="filter-button" data-filter="green-salad">Green Salad</button>
+      <button class="filter-button" data-filter="vermicelli">Vermicelli Salad</button>
       <button class="filter-button" data-filter="rice">Rice Boxes</button>
-      <button class="filter-button" data-filter="beverages">Beverages</button>
+      <button class="filter-button" data-filter="sides">Condiments and Sides</button>
+      <button class="filter-button" data-filter="pho">Pho</button>
+      <button class="filter-button" data-filter="beverages">Bubble Tea</button>
+      <button class="filter-button" data-filter="flavored-tea">Flavored Bubble Tea</button>
+      <button class="filter-button" data-filter="other-drinks">Other Beverages</button>
     </div>
     <p id="filter-message" aria-live="polite"></p>
 
-    <section data-category="sandwiches">
-      <h2>Sandwiches</h2>
+    <section data-category="appetizer">
+      <h2>Appetizers</h2>
       <div class="menu-grid">
         <article class="menu-card">
+          <h3>Shrimp Summer Rolls</h3>
+          <p>Two rice paper rolls with shrimp, greens and noodles, served with peanut hoisin.</p>
+          <div class="card-action">
+            <p>$8.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shredded Chicken Rolls</h3>
+          <p>Rice paper rolls filled with shredded chicken and greens.</p>
+          <div class="card-action">
+            <p>$8.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Pork Rolls</h3>
+          <p>Flame-grilled slices of marinated pork in rice paper.</p>
+          <div class="card-action">
+            <p>$8.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Smoked Duck Breast Rolls</h3>
+          <p>Two duck rolls with vermicelli, greens and peanut hoisin.</p>
+          <div class="card-action">
+            <p>$9.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Vegetarian Rolls</h3>
+          <p>Fresh vegetables and rice noodles wrapped in rice paper.</p>
+          <div class="card-action">
+            <p>$8.15</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Tofu Summer Rolls</h3>
+          <p>Lightly sweet fried tofu with greens and vermicelli.</p>
+          <div class="card-action">
+            <p>$8.35</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Pan Seared Pork Dumplings (6)</h3>
+          <p>Six pan-seared dumplings filled with pork, leek and bok choy.</p>
+          <div class="card-action">
+            <p>$9.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Pan Seared Veggie Dumplings (6)</h3>
+          <p>Six dumplings with cabbage, chives, mushrooms and noodles.</p>
+          <div class="card-action">
+            <p>$9.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="sandwiches">
+      <h2>Bánh Mì Sandwiches</h2>
+      <p>Crisp baguettes with cucumber, cilantro, pickled carrot, butter and mayo.</p>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>Traditional Bánh Mì</h3>
+          <p>Vietnamese ham, pâté and roasted pork.</p>
+          <div class="card-action">
+            <p>$12.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
           <h3>Grilled Pork Bánh Mì</h3>
-          <p>Flame-grilled pork, cucumber, cilantro, and pickled carrot on a crisp baguette.</p>
+          <p>Marinated pork sliced and grilled over an open flame.</p>
           <div class="card-action">
             <p>$12.25</p>
             <button class="remove" disabled>−</button>
@@ -53,9 +157,79 @@
         </article>
         <article class="menu-card">
           <h3>Grilled Chicken Bánh Mì</h3>
-          <p>Marinated grilled chicken with fresh herbs and pickled vegetables.</p>
+          <p>Grilled dark meat chicken in a Vietnamese marinade.</p>
           <div class="card-action">
             <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shredded Chicken Bánh Mì</h3>
+          <p>Poached chicken breast pulled into fine strips.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Beef Short Ribs Bánh Mì</h3>
+          <p>Beef braised overnight with star anise and lemongrass.</p>
+          <div class="card-action">
+            <p>$15.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Portobello Mushroom Bánh Mì</h3>
+          <p>Oven-glazed portobello with olive oil.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Tofu Bánh Mì</h3>
+          <p>Fried tofu with a lightly sweet finish.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Veggie Chicken Bánh Mì</h3>
+          <p>Thin slices of chicken-flavored tofu.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shrimp Bánh Mì</h3>
+          <p>Poached shrimp.</p>
+          <div class="card-action">
+            <p>$14.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Smoked Duck Breast Bánh Mì</h3>
+          <p>Smoked duck breast.</p>
+          <div class="card-action">
+            <p>$16.50</p>
             <button class="remove" disabled>−</button>
             <span class="quantity">0</span>
             <button class="add">Add</button>
@@ -64,14 +238,319 @@
       </div>
     </section>
 
-    <section data-category="appetizer">
-      <h2>Appetizer</h2>
+    <section data-category="tacos">
+      <h2>Vietnamese Style Tacos</h2>
+      <p>Two flour tortillas with your choice of bánh mì filling.</p>
       <div class="menu-grid">
         <article class="menu-card">
-          <h3>Shrimp Summer Rolls</h3>
-          <p>Fresh greens, rice vermicelli, shrimp, and peanut hoisin sauce.</p>
+          <h3>Traditional Tacos</h3>
+          <p>Vietnamese ham, pâté and roasted pork.</p>
           <div class="card-action">
-            <p>$8.50</p>
+            <p>$12.00</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Pork Tacos</h3>
+          <p>Marinated pork sliced and grilled over an open flame.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Chicken Tacos</h3>
+          <p>Grilled dark meat chicken in a Vietnamese marinade.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shredded Chicken Tacos</h3>
+          <p>Poached chicken breast pulled into fine strips.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Beef Short Ribs Tacos</h3>
+          <p>Beef braised overnight with star anise and lemongrass.</p>
+          <div class="card-action">
+            <p>$15.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Portobello Mushroom Tacos</h3>
+          <p>Oven-glazed portobello with olive oil.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Tofu Tacos</h3>
+          <p>Fried tofu with a lightly sweet finish.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Veggie Chicken Tacos</h3>
+          <p>Thin slices of chicken-flavored tofu.</p>
+          <div class="card-action">
+            <p>$12.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shrimp Tacos</h3>
+          <p>Poached shrimp.</p>
+          <div class="card-action">
+            <p>$13.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Smoked Duck Breast Tacos</h3>
+          <p>Smoked duck breast.</p>
+          <div class="card-action">
+            <p>$15.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="green-salad">
+      <h2>Green Salad</h2>
+      <p>Lettuce, tomato, cucumber and pickled vegetables with peanuts and onions.</p>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>Plain Green Salad</h3>
+          <p>Fresh greens with pickled carrot and daikon.</p>
+          <div class="card-action">
+            <p>$8.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Pork Green Salad</h3>
+          <p>Marinated pork sliced and grilled over an open flame.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Chicken Green Salad</h3>
+          <p>Grilled dark meat chicken in a Vietnamese marinade.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shredded Chicken Green Salad</h3>
+          <p>Poached chicken breast pulled into fine strips.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Beef Short Ribs Green Salad</h3>
+          <p>Beef braised overnight with star anise and lemongrass.</p>
+          <div class="card-action">
+            <p>$14.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Portobello Mushroom Green Salad</h3>
+          <p>Oven-glazed portobello with olive oil.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Tofu Green Salad</h3>
+          <p>Fried tofu with a lightly sweet finish.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Veggie Chicken Green Salad</h3>
+          <p>Thin slices of chicken-flavored tofu.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shrimp Green Salad</h3>
+          <p>Poached shrimp.</p>
+          <div class="card-action">
+            <p>$14.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Smoked Duck Breast Green Salad</h3>
+          <p>Smoked duck breast.</p>
+          <div class="card-action">
+            <p>$16.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="vermicelli">
+      <h2>Vermicelli Salad</h2>
+      <p>Rice noodles with lettuce, cucumber, scallion oil, crushed peanuts and onions.</p>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>Plain Vermicelli Salad</h3>
+          <p>Vermicelli with vegetables and scallion oil.</p>
+          <div class="card-action">
+            <p>$9.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Pork Vermicelli Salad</h3>
+          <p>Marinated pork sliced and grilled over an open flame.</p>
+          <div class="card-action">
+            <p>$13.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Chicken Vermicelli Salad</h3>
+          <p>Grilled dark meat chicken in a Vietnamese marinade.</p>
+          <div class="card-action">
+            <p>$13.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shredded Chicken Vermicelli Salad</h3>
+          <p>Poached chicken breast pulled into fine strips.</p>
+          <div class="card-action">
+            <p>$13.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Beef Short Ribs Vermicelli Salad</h3>
+          <p>Beef braised overnight with star anise and lemongrass.</p>
+          <div class="card-action">
+            <p>$15.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Portobello Mushroom Vermicelli Salad</h3>
+          <p>Oven-glazed portobello with olive oil.</p>
+          <div class="card-action">
+            <p>$13.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Tofu Vermicelli Salad</h3>
+          <p>Fried tofu with a lightly sweet finish.</p>
+          <div class="card-action">
+            <p>$13.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Veggie Chicken Vermicelli Salad</h3>
+          <p>Thin slices of chicken-flavored tofu.</p>
+          <div class="card-action">
+            <p>$13.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shrimp Vermicelli Salad</h3>
+          <p>Poached shrimp.</p>
+          <div class="card-action">
+            <p>$14.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Smoked Duck Breast Vermicelli Salad</h3>
+          <p>Smoked duck breast.</p>
+          <div class="card-action">
+            <p>$16.95</p>
             <button class="remove" disabled>−</button>
             <span class="quantity">0</span>
             <button class="add">Add</button>
@@ -82,12 +561,296 @@
 
     <section data-category="rice">
       <h2>Rice Boxes</h2>
+      <p>Steamed jasmine rice with salad, egg and roasted peanuts.</p>
       <div class="menu-grid">
         <article class="menu-card">
           <h3>Grilled Pork Rice Box</h3>
-          <p>Jasmine rice, grilled pork, side salad, egg, roasted peanuts, and fish sauce.</p>
+          <p>Marinated pork sliced and grilled over an open flame.</p>
           <div class="card-action">
-            <p>$12.50</p>
+            <p>$12.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Chicken Rice Box</h3>
+          <p>Grilled dark meat chicken in a Vietnamese marinade.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shredded Chicken Rice Box</h3>
+          <p>Poached chicken breast pulled into fine strips.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Beef Short Ribs Rice Box</h3>
+          <p>Beef braised overnight with star anise and lemongrass.</p>
+          <div class="card-action">
+            <p>$15.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Portobello Mushroom Rice Box</h3>
+          <p>Oven-glazed portobello with olive oil.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Tofu Rice Box</h3>
+          <p>Fried tofu with a lightly sweet finish.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Veggie Chicken Rice Box</h3>
+          <p>Thin slices of chicken-flavored tofu.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shrimp Rice Box</h3>
+          <p>Poached shrimp.</p>
+          <div class="card-action">
+            <p>$12.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Smoked Duck Breast Rice Box</h3>
+          <p>Smoked duck breast.</p>
+          <div class="card-action">
+            <p>$16.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="sides">
+      <h2>Condiments and Sides</h2>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>Fish Sauce</h3>
+          <p>A side of fish sauce for dipping or dressing.</p>
+          <div class="card-action">
+            <p>$1.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Peanut Hoisin Sauce</h3>
+          <p>Peanut and hoisin dipping sauce for summer rolls.</p>
+          <div class="card-action">
+            <p>$1.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Steamed Jasmine White Rice</h3>
+          <p>Half a pound of steamed jasmine rice.</p>
+          <div class="card-action">
+            <p>$3.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>DeepRiver Salt Kettle Chips</h3>
+          <p>Salted kettle-cooked potato chips.</p>
+          <div class="card-action">
+            <p>$3.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Extra Meat</h3>
+          <p>An extra portion of meat.</p>
+          <div class="card-action">
+            <p>$3.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Sweet &amp; Sour Carrot and Daikon (3 oz)</h3>
+          <p>Three ounces of pickled carrot and daikon.</p>
+          <div class="card-action">
+            <p>$2.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="pho">
+      <h2>Pho</h2>
+      <p>Rice noodle soups in beef broth with bean sprouts, Thai basil and lemon.</p>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>Sliced Beef Pho</h3>
+          <p>Sliced beef round and brisket with rice noodles.</p>
+          <div class="card-action">
+            <p>$14.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Pork Pho</h3>
+          <p>Marinated pork sliced and grilled over an open flame.</p>
+          <div class="card-action">
+            <p>$14.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Grilled Chicken Pho</h3>
+          <p>Grilled dark meat chicken in a Vietnamese marinade.</p>
+          <div class="card-action">
+            <p>$14.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shredded Chicken Pho</h3>
+          <p>Poached chicken breast pulled into fine strips.</p>
+          <div class="card-action">
+            <p>$14.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Beef Short Ribs Pho</h3>
+          <p>Beef braised overnight with star anise and lemongrass.</p>
+          <div class="card-action">
+            <p>$16.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Portobello Mushroom Pho</h3>
+          <p>Oven-glazed portobello with olive oil.</p>
+          <div class="card-action">
+            <p>$14.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Tofu Pho</h3>
+          <p>Fried tofu with a lightly sweet finish.</p>
+          <div class="card-action">
+            <p>$14.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Veggie Chicken Pho</h3>
+          <p>Thin slices of chicken-flavored tofu.</p>
+          <div class="card-action">
+            <p>$14.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Shrimp Pho</h3>
+          <p>Poached shrimp.</p>
+          <div class="card-action">
+            <p>$15.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Smoked Duck Breast Pho</h3>
+          <p>Smoked duck breast.</p>
+          <div class="card-action">
+            <p>$17.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Plain Pho</h3>
+          <p>Noodles and beef broth without a meat topping.</p>
+          <div class="card-action">
+            <p>$11.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Extra Beef Broth</h3>
+          <p>An additional container of beef broth.</p>
+          <div class="card-action">
+            <p>$4.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Extra Noodles</h3>
+          <p>An extra portion of rice noodles.</p>
+          <div class="card-action">
+            <p>$1.95</p>
             <button class="remove" disabled>−</button>
             <span class="quantity">0</span>
             <button class="add">Add</button>
@@ -97,13 +860,355 @@
     </section>
 
     <section data-category="beverages">
-      <h2>Beverages</h2>
+      <h2>Bubble Tea</h2>
       <div class="menu-grid">
         <article class="menu-card">
           <h3>Original Bubble Tea</h3>
           <p>Black tea with non-dairy creamer and chewy tapioca pearls.</p>
           <div class="card-action">
             <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Taro Bubble Tea</h3>
+          <p>Taro and green tea with non-dairy creamer.</p>
+          <div class="card-action">
+            <p>$5.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Matcha Bubble Tea</h3>
+          <p>Earthy matcha with non-dairy creamer.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Honeydew Bubble Tea</h3>
+          <p>Honeydew-flavored green tea with creamer.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Vietnamese Coffee Bubble Tea</h3>
+          <p>Coffee with condensed milk and tapioca pearls.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Thai Bubble Tea</h3>
+          <p>Thai tea with evaporated milk, condensed milk and half-and-half.</p>
+          <div class="card-action">
+            <p>$5.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Vanilla Flavored Boba</h3>
+          <p>Vanilla boba made without tea.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Coconut Bubble Tea</h3>
+          <p>Coconut-flavored green tea.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Almond Bubble Tea</h3>
+          <p>Green tea with almond flavor and non-dairy creamer.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Vanilla Latte Boba</h3>
+          <p>Vanilla latte with boba.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Coconut Coffee (Bubble Tea)</h3>
+          <p>Coconut coffee from the bubble tea menu.</p>
+          <div class="card-action">
+            <p>$6.00</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Bubble &amp; Jelly</h3>
+          <p>A serving of tapioca pearls and jelly.</p>
+          <div class="card-action">
+            <p>$1.25</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="flavored-tea">
+      <h2>Flavored Bubble Tea</h2>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>Mango Bubble Tea</h3>
+          <p>Mango with a green tea base.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Passion Fruit Bubble Tea</h3>
+          <p>Passion fruit with a green tea base.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Peach Bubble Tea</h3>
+          <p>Peach with a green tea base.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Green Apple Bubble Tea</h3>
+          <p>Green apple with a green tea base.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Strawberry Bubble Tea</h3>
+          <p>Strawberry with a black tea base.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Lychee Bubble Tea</h3>
+          <p>Lychee with a black tea base.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Honey Bubble Tea</h3>
+          <p>Honey-flavored bubble tea.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Black Tea Bubble Tea</h3>
+          <p>Black tea with tapioca pearls.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Jasmine Bubble Tea</h3>
+          <p>Jasmine green tea with sugar and non-dairy creamer.</p>
+          <div class="card-action">
+            <p>$5.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="other-drinks">
+      <h2>Other Beverages</h2>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>Bottled Water</h3>
+          <p>Still water in a bottle.</p>
+          <div class="card-action">
+            <p>$1.85</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Diet Coke</h3>
+          <p>Diet cola.</p>
+          <div class="card-action">
+            <p>$1.85</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Ginger Ale</h3>
+          <p>A 12 oz can of Canada Dry.</p>
+          <div class="card-action">
+            <p>$1.85</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Coca-Cola, 16 oz Can</h3>
+          <p>A 16 oz can of classic cola.</p>
+          <div class="card-action">
+            <p>$1.85</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Vietnamese Coffee</h3>
+          <p>French roast coffee and chicory with condensed milk and half-and-half.</p>
+          <div class="card-action">
+            <p>$4.50</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Plain Black Tea</h3>
+          <p>Unsweetened black tea without pearls.</p>
+          <div class="card-action">
+            <p>$3.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Plain Green Tea</h3>
+          <p>Plain green tea without sweetener.</p>
+          <div class="card-action">
+            <p>$3.75</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Sprite</h3>
+          <p>Lemon-lime soda.</p>
+          <div class="card-action">
+            <p>$1.85</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Honey with Lemon</h3>
+          <p>A 16 oz honey and lemon drink.</p>
+          <div class="card-action">
+            <p>$4.95</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Fresh Lemonade with Lime</h3>
+          <p>A 16 oz lemonade with lime.</p>
+          <div class="card-action">
+            <p>$3.85</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Thai Tea</h3>
+          <p>Thai tea from the drinks menu.</p>
+          <div class="card-action">
+            <p>$4.85</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Pellegrino Water</h3>
+          <p>Sparkling mineral water.</p>
+          <div class="card-action">
+            <p>$3.00</p>
+            <button class="remove" disabled>−</button>
+            <span class="quantity">0</span>
+            <button class="add">Add</button>
+          </div>
+        </article>
+        <article class="menu-card">
+          <h3>Coconut Coffee (Other Beverages)</h3>
+          <p>Coconut coffee from the regular drinks menu.</p>
+          <div class="card-action">
+            <p>$5.00</p>
             <button class="remove" disabled>−</button>
             <span class="quantity">0</span>
             <button class="add">Add</button>
